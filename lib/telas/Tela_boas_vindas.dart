@@ -9,19 +9,7 @@ class TelaBoasVindas extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       //para usar a tela inteira
-      body: Container(
-        width: double.infinity,
-        height: double.infinity,
-        //fundo degrade
-
-        decoration: const BoxDecoration(
-          gradient: LinearGradient(
-            colors: [Color(0xFFFFF3E0), Color(0xFFFFE0B2), Color(0xFFFFCC80)],
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-          ),
-        ),
-        child: SafeArea(
+      body: SafeArea(
           child: Center(
             child: SingleChildScrollView(
               padding: const EdgeInsets.all(25),
@@ -77,7 +65,7 @@ class TelaBoasVindas extends StatelessWidget {
                     'Seu próximo universo \n em cada página.',
                     textAlign: TextAlign.center,
                     style: TextStyle(
-                      color: Colors.orange,
+                      color: Colors.black87,
                       fontSize: 30,
                       fontWeight: FontWeight.bold,
                     ),
@@ -87,7 +75,7 @@ class TelaBoasVindas extends StatelessWidget {
                   const Text(
                     ' Organize suas leituras e descubra novas histórias. ',
                     textAlign: TextAlign.center,
-                    style: TextStyle(color: Colors.orange, fontSize: 15),
+                    style: TextStyle(color: Colors.black54, fontSize: 15),
                   ),
 
                   const SizedBox(height: 30),
@@ -129,7 +117,7 @@ class TelaBoasVindas extends StatelessWidget {
             ),
           ),
         ),
-      ),
+      
     );
   }
 }
