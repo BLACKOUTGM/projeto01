@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:tabalho01/telas/tela_principal.dart';
-import 'package:tabalho01/widgets/campo_senha.dart';
+
 import 'package:tabalho01/widgets/campo_texto.dart';
 
 class TelaCadastro extends StatelessWidget {
@@ -9,6 +9,7 @@ class TelaCadastro extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Colors.black87,
       body: SafeArea(
         child: Center(
           child: SingleChildScrollView(
@@ -23,17 +24,17 @@ class TelaCadastro extends StatelessWidget {
                       style: TextStyle(
                         fontSize: 30,
                         fontWeight: FontWeight.bold,
-                        color: Colors.orange,
+                        color: Colors.white,
                       ),
                     ),
                     const SizedBox(height: 6),
 
                     const Text(
-                      'informe seus dados para fazer sua conta ',
+                      'informe seus dados para criar sua conta ',
                       style: TextStyle(
                         fontSize: 16,
                         fontWeight: FontWeight.bold,
-                        color: Colors.orange,
+                        color: Colors.white,
                       ),
                     ),
                     const SizedBox(height: 10),
@@ -48,7 +49,7 @@ class TelaCadastro extends StatelessWidget {
 
                     const CampoTexto(
                       titulo: 'Crie uma senha ',
-                      dica: '',
+                      dica: 'Crie uma senha ',
                       icone: Icons.password,
                     ),
 

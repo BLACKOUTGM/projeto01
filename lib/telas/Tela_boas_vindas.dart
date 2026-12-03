@@ -8,100 +8,69 @@ class TelaBoasVindas extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      //para usar a tela inteira
+      backgroundColor: Colors.black87,
       body: SafeArea(
-          child: Center(
-            child: SingleChildScrollView(
-              padding: const EdgeInsets.all(25),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-
-                children: [
-                  //icone com text lado a lado
-                  Row(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      const Icon(Icons.book, color: Colors.orange, size: 24),
-                      Text(
-                        'E-BOOK',
-                        style: TextStyle(
-                          fontSize: 16,
-                          fontWeight: FontWeight.bold,
-                          letterSpacing: 5,
-                          color: Colors.orange,
-                        ),
-                      ),
-                    ],
-                  ),
-
-                  const SizedBox(height: 50),
-
-                  Container(
-                    width: 200,
-
-                    decoration: BoxDecoration(
-                      color: const Color.fromARGB(205, 255, 255, 255),
-                      borderRadius: BorderRadius.circular(20),
-                      boxShadow: [
-                        BoxShadow(
-                          color: Colors.orange.withValues(alpha: 0.8),
-                          blurRadius: 12,
-                          offset: const Offset(0, 0),
-                        ),
-                      ],
-                    ),
-
-                    child: const Center(
-                      child: Icon(
-                        Icons.auto_stories_rounded,
-                        size: 100,
+        child: Center(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.all(25),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                const Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Text(
+                      'CANTINHO LITERÁRIO',
+                      style: TextStyle(
+                        fontSize: 16,
+                        fontWeight: FontWeight.bold,
                         color: Colors.orange,
                       ),
                     ),
+
+                    Icon(Icons.star),
+                  ],
+                ),
+                const SizedBox(height: 10),
+                const Center(
+                  child: Icon(
+                    Icons.auto_stories_rounded,
+                    size: 100,
+                    color: Colors.orange,
                   ),
-                  const SizedBox(height: 30),
-
-                  const Text(
-                    'Seu próximo universo \n em cada página.',
-                    textAlign: TextAlign.center,
-                    style: TextStyle(
-                      color: Colors.black87,
-                      fontSize: 30,
-                      fontWeight: FontWeight.bold,
-                    ),
+                ),
+                const SizedBox(height: 30),
+                const Text(
+                  'Seu próximo universo \n em cada página.',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    color: Colors.white,
+                    fontSize: 30,
+                    fontWeight: FontWeight.bold,
                   ),
-                  const SizedBox(height: 30),
+                ),
+                const SizedBox(height: 30),
+                const Text(
+                  'Organize suas leituras e descubra novas histórias.',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(color: Colors.white, fontSize: 15),
+                ),
+                const SizedBox(height: 30),
 
-                  const Text(
-                    ' Organize suas leituras e descubra novas histórias. ',
-                    textAlign: TextAlign.center,
-                    style: TextStyle(color: Colors.black54, fontSize: 15),
-                  ),
-
-                  const SizedBox(height: 30),
-
-                  //botao para avançar para tela de login
-                  Container(
-                    width: 45,
-                    height: 45,
-                    decoration: BoxDecoration(
+                // Botão para avançar para tela de login
+                Center(
+                  child: Container(
+                    width: 55,
+                    height: 55,
+                    decoration: const BoxDecoration(
                       color: Colors.orange,
-                      borderRadius: BorderRadius.circular(50),
-                      boxShadow: [
-                        BoxShadow(
-                          color: Colors.orange.withValues(alpha: 0.8),
-                          blurRadius: 12,
-                          offset: const Offset(0, 0),
-                        ),
-                      ],
+                      shape: BoxShape.circle,
                     ),
-
-                    child: TextButton(
-                      child: Text(
-                        'começar agora',
-                        style: TextStyle(color: Colors.white),
+                    child: IconButton(
+                      icon: const Icon(
+                        Icons.arrow_forward, // Seta apontando para frente
+                        color: Colors.white,
                       ),
-
                       onPressed: () {
                         Navigator.push(
                           context,
@@ -112,12 +81,12 @@ class TelaBoasVindas extends StatelessWidget {
                       },
                     ),
                   ),
-                ],
-              ),
+                ),
+              ],
             ),
           ),
         ),
-      
+      ),
     );
   }
 }

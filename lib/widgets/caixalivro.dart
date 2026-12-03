@@ -1,16 +1,14 @@
 import 'package:flutter/material.dart';
 
-class _BookCard extends StatelessWidget {
-  final String title;
-  final String author;
-  final String rating;
-  final Color coverColor;
+class CaixaLivro extends StatelessWidget {
+  final String titulo;
+  final String altor;
+  final Color cor;
 
-  const _BookCard({
-    required this.title,
-    required this.author,
-    required this.rating,
-    required this.coverColor,
+  const CaixaLivro({
+    required this.titulo,
+    required this.altor,
+    required this.cor,
   });
 
   @override
@@ -23,7 +21,7 @@ class _BookCard extends StatelessWidget {
           Container(
             height: 155,
             decoration: BoxDecoration(
-              color: coverColor,
+              color: cor,
               borderRadius: BorderRadius.circular(14),
               boxShadow: [
                 BoxShadow(
@@ -58,13 +56,6 @@ class _BookCard extends StatelessWidget {
                       children: [
                         const Icon(Icons.star, color: Colors.amber, size: 12),
                         const SizedBox(width: 2),
-                        Text(
-                          rating,
-                          style: const TextStyle(
-                            color: Colors.white,
-                            fontSize: 11,
-                          ),
-                        ),
                       ],
                     ),
                   ),
@@ -74,17 +65,17 @@ class _BookCard extends StatelessWidget {
           ),
           const SizedBox(height: 8),
           Text(
-            title,
+            titulo,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
             style: const TextStyle(
               fontWeight: FontWeight.bold,
               fontSize: 14,
-              color: Color(0xFF2D2424),
+              color: Colors.white60,
             ),
           ),
           Text(
-            author,
+            altor,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
             style: const TextStyle(fontSize: 12, color: Color(0xFF6E6259)),

@@ -10,6 +10,7 @@ class TelaLogin extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Colors.black87,
       //Utilizando a tela inteira, sem AppBar.
       body: SafeArea(
         child: Center(
@@ -26,7 +27,7 @@ class TelaLogin extends StatelessWidget {
                       style: TextStyle(
                         fontSize: 30,
                         fontWeight: FontWeight.bold,
-                        color: Colors.black87,
+                        color: Colors.white,
                       ),
                     ),
                     const SizedBox(height: 8),
@@ -34,7 +35,7 @@ class TelaLogin extends StatelessWidget {
                     const Text(
                       'Entre com sua conta para continuar sua leitura.',
                       textAlign: TextAlign.center,
-                      style: TextStyle(fontSize: 16, color: Colors.black54),
+                      style: TextStyle(fontSize: 16, color: Colors.white),
                     ),
                     const SizedBox(height: 16),
 
@@ -62,7 +63,7 @@ class TelaLogin extends StatelessWidget {
                         child: const Text(
                           'Esqueceu a senha? ',
                           style: TextStyle(
-                            color: Colors.black54,
+                            color: Colors.white,
                             fontSize: 16,
                             fontWeight: FontWeight.bold,
                           ),
@@ -105,7 +106,10 @@ class TelaLogin extends StatelessWidget {
                     Row(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
-                        const Text('Não tem uma conta? '),
+                        const Text(
+                          'Não tem uma conta? ',
+                          style: TextStyle(color: Colors.white),
+                        ),
                         GestureDetector(
                           onTap: () {
                             Navigator.push(

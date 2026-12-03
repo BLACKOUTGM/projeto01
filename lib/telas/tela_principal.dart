@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:tabalho01/telas/Tela_perfil.dart';
+import 'package:tabalho01/widgets/caixalivro.dart';
 
 class TelaPrincipal extends StatefulWidget {
   const TelaPrincipal({super.key});
@@ -18,11 +19,12 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
   ];
 
   int _selectedCategory = 0;
-  int _selectedIndex = 0; // Variável adicionada para corrigir o erro
+  int _selectedIndex = 0;
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+      backgroundColor: Colors.black87,
       body: SafeArea(
         child: SingleChildScrollView(
           padding: const EdgeInsets.all(20),
@@ -38,18 +40,15 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          'Olá, leitor',
-                          style: TextStyle(
-                            fontSize: 15,
-                            color: Color(0xFF6E6259),
-                          ),
+                          'Olá, leitor! 👋',
+                          style: TextStyle(fontSize: 15, color: Colors.white),
                         ),
                         Text(
-                          'O que vamos ler hoje?',
+                          'O que você gostaria de ler hoje?',
                           style: TextStyle(
-                            fontSize: 28,
+                            fontSize: 25,
                             fontWeight: FontWeight.bold,
-                            color: Colors.black87,
+                            color: Colors.orange,
                           ),
                         ),
                       ],
@@ -59,7 +58,7 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
                     icon: const Icon(
                       Icons.account_circle,
                       size: 36,
-                      color: Colors.orange,
+                      color: Colors.white70,
                     ),
                     onPressed: () {
                       Navigator.push(
@@ -78,9 +77,9 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
               TextField(
                 decoration: InputDecoration(
                   hintText: 'Buscar livro, autor ou gênero...',
-                  prefixIcon: const Icon(Icons.search, color: Colors.orange),
+                  prefixIcon: const Icon(Icons.search, color: Colors.black),
                   filled: true,
-                  fillColor: Colors.white,
+                  fillColor: Colors.white70,
                   border: OutlineInputBorder(
                     borderRadius: BorderRadius.circular(12),
                     borderSide: BorderSide.none,
@@ -94,7 +93,7 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
                 'Continuar lendo',
                 style: TextStyle(
                   fontSize: 22,
-                  color: Colors.black87,
+                  color: Colors.orange,
                   fontWeight: FontWeight.bold,
                 ),
               ),
@@ -208,6 +207,25 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
                   },
                 ),
               ),
+
+              const SizedBox(height: 20),
+
+              Text(
+                'Sugestões',
+                style: TextStyle(
+                  fontSize: 22,
+                  color: Colors.orange,
+                  fontWeight: FontWeight.bold,
+                ),
+              ),
+
+              const SizedBox(height: 20),
+
+              const CaixaLivro(
+                titulo: 'Conde Monte Cristo',
+                altor: 'Alexandre Dumas',
+                cor: Colors.white60,
+              ),
             ],
           ),
         ),
@@ -225,8 +243,8 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
             );
           }
         },
-        backgroundColor: Colors.white,
-        indicatorColor: const Color(0xFFD96B43).withOpacity(0.2),
+        backgroundColor: Colors.white70,
+        indicatorColor: const Color(0xFFFFE0B2).withOpacity(0.2),
         destinations: const [
           NavigationDestination(
             icon: Icon(Icons.home_rounded),
