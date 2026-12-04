@@ -17,7 +17,7 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
     'Ficção',
     'Suspense',
   ];
-
+  //declarando variaveis
   int _selectedCategory = 0;
   int _selectedIndex = 0;
 
@@ -145,6 +145,9 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
                             style: TextStyle(fontSize: 12, color: Colors.white),
                           ),
                           const SizedBox(height: 12),
+
+                          //retângulo com cantos arredondados
+                          //barra de porcentagem progresso de leitura
                           ClipRRect(
                             borderRadius: BorderRadius.circular(4),
                             child: const LinearProgressIndicator(
@@ -172,7 +175,7 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
               ),
               const SizedBox(height: 25),
 
-              // Categorias horizontais
+              // Categorias para fazer as opçoes rolarem horizontalmente
               SizedBox(
                 height: 40,
                 child: ListView.separated(
@@ -244,7 +247,7 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
           }
         },
         backgroundColor: Colors.white70,
-        indicatorColor: const Color(0xFFFFE0B2).withOpacity(0.2),
+        indicatorColor: const Color(0xFFFF9800).withOpacity(0.2),
         destinations: const [
           NavigationDestination(
             icon: Icon(Icons.home_rounded),

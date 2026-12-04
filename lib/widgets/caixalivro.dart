@@ -71,14 +71,14 @@ class CaixaLivro extends StatelessWidget {
             style: const TextStyle(
               fontWeight: FontWeight.bold,
               fontSize: 14,
-              color: Colors.white60,
+              color: Colors.white,
             ),
           ),
           Text(
             altor,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
-            style: const TextStyle(fontSize: 12, color: Color(0xFF6E6259)),
+            style: const TextStyle(fontSize: 12, color: Colors.white60),
           ),
         ],
       ),
