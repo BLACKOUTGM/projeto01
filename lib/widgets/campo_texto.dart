@@ -26,6 +26,10 @@ class CampoTexto extends StatelessWidget {
         fillColor: Colors.white,
 
         border: OutlineInputBorder(borderRadius: BorderRadius.circular(10)),
+        focusedBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(10),
+          borderSide: BorderSide(color: Colors.orange, width: 2),
+        ),
       ),
     );
   }

@@ -119,10 +119,13 @@ class TelaPerfil extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text('Nome', style: TextStyle(fontSize: 20)),
+                          Text('Nome:', style: TextStyle(fontSize: 20)),
 
                           const SizedBox(height: 15),
-                          Text('E-mail', style: TextStyle(fontSize: 20)),
+                          Text('E-mail:', style: TextStyle(fontSize: 20)),
+
+                          const SizedBox(height: 15),
+                          Text('Idade:', style: TextStyle(fontSize: 20)),
                         ],
                       ),
                     ),

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:tabalho01/telas/Tela_boas_vindas.dart';
 import 'package:tabalho01/telas/Tela_perfil.dart';
 import 'package:tabalho01/widgets/caixalivro.dart';
 
@@ -20,7 +21,7 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
   //declarando variaveis
   int _selectedCategory = 0;
   int _selectedIndex = 0;
-
+  bool isExpanded = false;
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -55,8 +56,10 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
                     ),
                   ),
                   IconButton(
+                    tooltip: 'Sair da conta ',
                     icon: const Icon(
-                      Icons.account_circle,
+                      Icons.exit_to_app_rounded,
+
                       size: 36,
                       color: Colors.white70,
                     ),
@@ -64,7 +67,7 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
                       Navigator.push(
                         context,
                         MaterialPageRoute(
-                          builder: (context) => const TelaPerfil(),
+                          builder: (context) => const TelaBoasVindas(),
                         ),
                       );
                     },
@@ -224,10 +227,23 @@ class _TelaPrincipalState extends State<TelaPrincipal> {
 
               const SizedBox(height: 20),
 
-              const CaixaLivro(
+              CaixaLivro(
+                // Substitua o trecho final da sua Column por este:
+
                 titulo: 'Conde Monte Cristo',
-                altor: 'Alexandre Dumas',
-                cor: Colors.white60,
+                sinopse:
+                    'A história acompanha Edmond Dantès, um jovem marinheiro'
+                    'preso injustamente por traição que passa 14 anos no Castelo de If,'
+                    ' foge após conhecer o abade Faria, encontra um tesouro escondido e retorna disfarçado como o ...',
+                autor: 'Alexandre Dumas (pai)',
+                isExpanded: isExpanded,
+                onTap: () {
+                  setState(() {
+                    isExpanded = !isExpanded;
+                  });
+                },
+
+                // Ação ao clicar no livro
               ),
             ],
           ),

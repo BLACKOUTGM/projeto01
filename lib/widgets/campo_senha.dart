@@ -24,6 +24,10 @@ class _CampoSenhaState extends State<CampoSenha> {
         fillColor: Colors.white,
         border: OutlineInputBorder(borderRadius: BorderRadius.circular(10)),
 
+        focusedBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(10),
+          borderSide: BorderSide(color: Colors.orange, width: 2),
+        ),
         suffixIcon: IconButton(
           icon: Icon(mostrarSenha ? Icons.visibility : Icons.visibility_off),
 

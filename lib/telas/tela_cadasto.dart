@@ -48,9 +48,17 @@ class TelaCadastro extends StatelessWidget {
                     const SizedBox(height: 20),
 
                     const CampoTexto(
-                      titulo: 'Crie uma senha ',
-                      dica: 'Crie uma senha ',
-                      icone: Icons.password,
+                      titulo: 'Crie sua senha ',
+                      dica: 'Crie sua senha ',
+                      icone: Icons.lock,
+                    ),
+
+                    const SizedBox(height: 20),
+
+                    const CampoTexto(
+                      titulo: 'Confirme a senha  ',
+                      dica: 'Confirme a senha ',
+                      icone: Icons.lock,
                     ),
 
                     const SizedBox(height: 20),

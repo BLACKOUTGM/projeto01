@@ -27,8 +27,6 @@ class TelaBoasVindas extends StatelessWidget {
                         color: Colors.orange,
                       ),
                     ),
-
-                    Icon(Icons.star),
                   ],
                 ),
                 const SizedBox(height: 10),
